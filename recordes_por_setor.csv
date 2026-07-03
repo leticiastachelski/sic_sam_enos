@@ -1,0 +1,101 @@
+Setor,Tipo,Ano,SIA (10⁶ km²),Mês,SAM no mês,Fase SAM (mês),Niño no mês,Fase ENOS (mês),SAM médio anual,Fase SAM (anual),Niño médio anual,Fase ENOS (anual),SAM lag 3m,Fase SAM (lag),Niño lag 3m,Fase ENOS (lag)
+Weddell Sea,min_anual,1998,0.64,FEB,0.39,Positivo,1.75,El Niño,0.78,Positivo,-0.29,Neutro,-0.78,Negativo,2.16,El Niño
+Weddell Sea,min_anual,1999,0.67,FEB,0.46,Positivo,-1.13,La Niña,0.63,Positivo,-1.21,La Niña,1.08,Positivo,-1.61,La Niña
+Weddell Sea,min_anual,1988,0.67,FEB,0.55,Positivo,0.14,Neutro,-0.32,Negativo,-1.13,La Niña,0.24,Positivo,0.73,El Niño
+Weddell Sea,min_anual,1993,0.68,FEB,0.44,Positivo,0.25,Neutro,0.57,Positivo,0.21,Neutro,-0.55,Negativo,0.05,Neutro
+Weddell Sea,min_anual,1985,0.7,FEB,0.22,Positivo,-0.98,La Niña,0.48,Positivo,-0.89,La Niña,-0.76,Negativo,-1.41,La Niña
+Weddell Sea,max_anual,2020,6.7,SEP,0.19,Positivo,-0.68,La Niña,0.43,Positivo,-0.31,Neutro,-0.07,Neutro,-0.34,Neutro
+Weddell Sea,max_anual,2009,6.64,SEP,-0.02,Neutro,0.71,El Niño,-0.19,Negativo,0.39,Neutro,-0.8,Negativo,0.59,El Niño
+Weddell Sea,max_anual,2007,6.61,SEP,0.03,Neutro,-1.0,La Niña,-0.47,Negativo,-0.51,La Niña,-1.31,Negativo,-0.41,Neutro
+Weddell Sea,max_anual,2019,6.51,SEP,0.56,Positivo,0.04,Neutro,-0.16,Negativo,0.54,El Niño,-0.0,Neutro,0.37,Neutro
+Weddell Sea,max_anual,2011,6.49,SEP,-1.25,Negativo,-0.69,La Niña,-0.05,Neutro,-0.74,La Niña,-0.9,Negativo,-0.31,Neutro
+Weddell Sea,sep_max,2020,6.7,SEP,0.19,Positivo,-0.68,La Niña,NaN,SEM DADO,NaN,SEM DADO,-0.07,Neutro,-0.34,Neutro
+Weddell Sea,sep_max,2009,6.64,SEP,-0.02,Neutro,0.71,El Niño,NaN,SEM DADO,NaN,SEM DADO,-0.8,Negativo,0.59,El Niño
+Weddell Sea,sep_max,2007,6.61,SEP,0.03,Neutro,-1.0,La Niña,NaN,SEM DADO,NaN,SEM DADO,-1.31,Negativo,-0.41,Neutro
+Weddell Sea,sep_max,2019,6.51,SEP,0.56,Positivo,0.04,Neutro,NaN,SEM DADO,NaN,SEM DADO,-0.0,Neutro,0.37,Neutro
+Weddell Sea,sep_max,2011,6.49,SEP,-1.25,Negativo,-0.69,La Niña,NaN,SEM DADO,NaN,SEM DADO,-0.9,Negativo,-0.31,Neutro
+Weddell Sea,sep_min,1985,5.02,SEP,1.51,Positivo,-0.79,La Niña,NaN,SEM DADO,NaN,SEM DADO,0.73,Positivo,-0.83,La Niña
+Weddell Sea,sep_min,1986,5.03,SEP,0.85,Positivo,0.37,Neutro,NaN,SEM DADO,NaN,SEM DADO,-0.23,Negativo,-0.01,Neutro
+Weddell Sea,sep_min,1990,5.04,SEP,1.48,Positivo,-0.01,Neutro,NaN,SEM DADO,NaN,SEM DADO,-0.22,Negativo,-0.06,Neutro
+Weddell Sea,sep_min,2001,5.16,SEP,1.16,Positivo,-0.22,Neutro,NaN,SEM DADO,NaN,SEM DADO,0.12,Positivo,-0.11,Neutro
+Weddell Sea,sep_min,1982,5.17,SEP,1.58,Positivo,1.43,El Niño,NaN,SEM DADO,NaN,SEM DADO,0.43,Positivo,0.56,El Niño
+Indian Ocean,min_anual,1988,0.06,FEB,0.55,Positivo,0.14,Neutro,-0.32,Negativo,-1.13,La Niña,0.24,Positivo,0.73,El Niño
+Indian Ocean,min_anual,2004,0.06,FEB,-1.18,Negativo,0.07,Neutro,0.19,Positivo,0.33,Neutro,-0.41,Negativo,0.26,Neutro
+Indian Ocean,min_anual,2003,0.08,MAR,-0.19,Negativo,0.43,Neutro,-0.22,Negativo,0.18,Neutro,-0.01,Neutro,0.93,El Niño
+Indian Ocean,min_anual,1987,0.08,FEB,-0.71,Negativo,0.81,El Niño,-0.15,Negativo,0.89,El Niño,-0.1,Neutro,0.82,El Niño
+Indian Ocean,min_anual,1996,0.09,FEB,-0.52,Negativo,-0.82,La Niña,-0.19,Negativo,-0.53,La Niña,0.65,Positivo,-0.93,La Niña
+Indian Ocean,max_anual,2010,4.05,OCT,1.33,Positivo,-1.41,La Niña,0.79,Positivo,-0.33,Neutro,1.45,Positivo,-1.21,La Niña
+Indian Ocean,max_anual,2006,3.78,SEP,-0.32,Negativo,0.54,El Niño,0.26,Positivo,0.1,Neutro,-0.12,Negativo,0.16,Neutro
+Indian Ocean,max_anual,2014,3.77,OCT,-0.04,Neutro,0.46,Neutro,0.08,Neutro,0.13,Neutro,-0.31,Negativo,0.07,Neutro
+Indian Ocean,max_anual,2020,3.76,SEP,0.19,Positivo,-0.68,La Niña,0.43,Positivo,-0.31,Neutro,-0.07,Neutro,-0.34,Neutro
+Indian Ocean,max_anual,2018,3.65,OCT,0.53,Positivo,0.92,El Niño,0.43,Positivo,0.09,Neutro,0.5,Positivo,0.3,Neutro
+Indian Ocean,sep_max,2006,3.78,SEP,-0.32,Negativo,0.54,El Niño,NaN,SEM DADO,NaN,SEM DADO,-0.12,Negativo,0.16,Neutro
+Indian Ocean,sep_max,2010,3.78,SEP,0.4,Positivo,-1.39,La Niña,NaN,SEM DADO,NaN,SEM DADO,2.0,Positivo,-0.95,La Niña
+Indian Ocean,sep_max,2020,3.76,SEP,0.19,Positivo,-0.68,La Niña,NaN,SEM DADO,NaN,SEM DADO,-0.07,Neutro,-0.34,Neutro
+Indian Ocean,sep_max,2014,3.72,SEP,-1.12,Negativo,0.34,Neutro,NaN,SEM DADO,NaN,SEM DADO,0.34,Positivo,0.12,Neutro
+Indian Ocean,sep_max,2021,3.58,SEP,1.34,Positivo,-0.29,Neutro,NaN,SEM DADO,NaN,SEM DADO,0.16,Positivo,-0.17,Neutro
+Indian Ocean,sep_min,1996,2.42,SEP,-1.31,Negativo,-0.41,Neutro,NaN,SEM DADO,NaN,SEM DADO,-0.58,Negativo,-0.38,Neutro
+Indian Ocean,sep_min,2025,2.53,SEP,-0.71,Negativo,-0.42,Neutro,NaN,SEM DADO,NaN,SEM DADO,0.44,Positivo,-0.14,Neutro
+Indian Ocean,sep_min,1986,2.68,SEP,0.85,Positivo,0.37,Neutro,NaN,SEM DADO,NaN,SEM DADO,-0.23,Negativo,-0.01,Neutro
+Indian Ocean,sep_min,1991,2.68,SEP,-0.51,Negativo,0.32,Neutro,NaN,SEM DADO,NaN,SEM DADO,-0.78,Negativo,0.5,El Niño
+Indian Ocean,sep_min,1984,2.69,SEP,0.33,Positivo,-0.44,Neutro,NaN,SEM DADO,NaN,SEM DADO,0.26,Positivo,-0.77,La Niña
+Western Pacific Ocean,min_anual,2002,0.09,FEB,1.33,Positivo,0.02,Neutro,-0.6,Negativo,0.56,El Niño,1.07,Positivo,-0.4,Neutro
+Western Pacific Ocean,min_anual,1986,0.1,MAR,-0.77,Negativo,-0.62,La Niña,-0.25,Negativo,-0.07,Neutro,-0.06,Neutro,-0.74,La Niña
+Western Pacific Ocean,min_anual,1984,0.15,FEB,-0.54,Negativo,-0.21,Neutro,-0.27,Negativo,-0.78,La Niña,0.04,Neutro,-1.19,La Niña
+Western Pacific Ocean,min_anual,2000,0.15,FEB,0.62,Positivo,-1.6,La Niña,-0.12,Negativo,-0.95,La Niña,1.32,Positivo,-1.73,La Niña
+Western Pacific Ocean,min_anual,1987,0.17,FEB,-0.71,Negativo,0.81,El Niño,-0.15,Negativo,0.89,El Niño,-0.1,Neutro,0.82,El Niño
+Western Pacific Ocean,max_anual,2020,2.25,SEP,0.19,Positivo,-0.68,La Niña,0.43,Positivo,-0.31,Neutro,-0.07,Neutro,-0.34,Neutro
+Western Pacific Ocean,max_anual,2019,2.18,SEP,0.56,Positivo,0.04,Neutro,-0.16,Negativo,0.54,El Niño,-0.0,Neutro,0.37,Neutro
+Western Pacific Ocean,max_anual,2013,2.1,SEP,-1.66,Negativo,0.02,Neutro,0.03,Neutro,-0.25,Neutro,-0.3,Negativo,-0.38,Neutro
+Western Pacific Ocean,max_anual,2012,2.09,SEP,0.56,Positivo,0.4,Neutro,0.13,Positivo,-0.02,Neutro,0.52,Positivo,0.45,Neutro
+Western Pacific Ocean,max_anual,2014,2.06,SEP,-1.12,Negativo,0.34,Neutro,0.08,Neutro,0.13,Neutro,0.34,Positivo,0.12,Neutro
+Western Pacific Ocean,sep_max,2020,2.25,SEP,0.19,Positivo,-0.68,La Niña,NaN,SEM DADO,NaN,SEM DADO,-0.07,Neutro,-0.34,Neutro
+Western Pacific Ocean,sep_max,2019,2.18,SEP,0.56,Positivo,0.04,Neutro,NaN,SEM DADO,NaN,SEM DADO,-0.0,Neutro,0.37,Neutro
+Western Pacific Ocean,sep_max,2013,2.1,SEP,-1.66,Negativo,0.02,Neutro,NaN,SEM DADO,NaN,SEM DADO,-0.3,Negativo,-0.38,Neutro
+Western Pacific Ocean,sep_max,2012,2.09,SEP,0.56,Positivo,0.4,Neutro,NaN,SEM DADO,NaN,SEM DADO,0.52,Positivo,0.45,Neutro
+Western Pacific Ocean,sep_max,2014,2.06,SEP,-1.12,Negativo,0.34,Neutro,NaN,SEM DADO,NaN,SEM DADO,0.34,Positivo,0.12,Neutro
+Western Pacific Ocean,sep_min,1989,0.9,SEP,-0.12,Negativo,-0.51,La Niña,NaN,SEM DADO,NaN,SEM DADO,1.11,Positivo,-0.64,La Niña
+Western Pacific Ocean,sep_min,2000,1.11,SEP,-1.85,Negativo,-0.54,La Niña,NaN,SEM DADO,NaN,SEM DADO,-0.17,Negativo,-0.62,La Niña
+Western Pacific Ocean,sep_min,2004,1.2,SEP,0.25,Positivo,0.66,El Niño,NaN,SEM DADO,NaN,SEM DADO,0.87,Positivo,0.39,Neutro
+Western Pacific Ocean,sep_min,1992,1.29,SEP,0.44,Positivo,-0.14,Neutro,NaN,SEM DADO,NaN,SEM DADO,-1.04,Negativo,0.11,Neutro
+Western Pacific Ocean,sep_min,2002,1.29,SEP,-0.86,Negativo,0.92,El Niño,NaN,SEM DADO,NaN,SEM DADO,-0.6,Negativo,0.64,El Niño
+Ross Sea,min_anual,2017,0.15,FEB,-0.01,Neutro,0.09,Neutro,0.45,Positivo,-0.12,Neutro,-1.07,Negativo,-0.43,Neutro
+Ross Sea,min_anual,1984,0.18,FEB,-0.54,Negativo,-0.21,Neutro,-0.27,Negativo,-0.78,La Niña,0.04,Neutro,-1.19,La Niña
+Ross Sea,min_anual,2018,0.19,FEB,1.04,Positivo,-0.78,La Niña,0.43,Positivo,0.09,Neutro,1.01,Positivo,-0.89,La Niña
+Ross Sea,min_anual,1997,0.19,FEB,-0.24,Negativo,-0.44,Neutro,-0.06,Neutro,0.96,El Niño,-0.44,Negativo,-0.55,La Niña
+Ross Sea,min_anual,1983,0.23,FEB,-1.08,Negativo,1.8,El Niño,0.07,Neutro,0.17,Neutro,-1.37,Negativo,2.13,El Niño
+Ross Sea,max_anual,2007,4.05,SEP,0.03,Neutro,-1.0,La Niña,-0.47,Negativo,-0.51,La Niña,-1.31,Negativo,-0.41,Neutro
+Ross Sea,max_anual,2025,4.02,SEP,-0.71,Negativo,-0.42,Neutro,-0.09,Neutro,-0.32,Neutro,0.44,Positivo,-0.14,Neutro
+Ross Sea,max_anual,2009,3.87,AUG,-0.69,Negativo,0.67,El Niño,-0.19,Negativo,0.39,Neutro,-0.81,Negativo,0.44,Neutro
+Ross Sea,max_anual,2022,3.87,AUG,0.73,Positivo,-1.01,La Niña,0.68,Positivo,-0.86,La Niña,-0.11,Negativo,-0.77,La Niña
+Ross Sea,max_anual,2010,3.8,AUG,1.51,Positivo,-1.3,La Niña,0.79,Positivo,-0.33,Neutro,1.84,Positivo,-0.57,La Niña
+Ross Sea,sep_max,2007,4.05,SEP,0.03,Neutro,-1.0,La Niña,NaN,SEM DADO,NaN,SEM DADO,-1.31,Negativo,-0.41,Neutro
+Ross Sea,sep_max,2025,4.02,SEP,-0.71,Negativo,-0.42,Neutro,NaN,SEM DADO,NaN,SEM DADO,0.44,Positivo,-0.14,Neutro
+Ross Sea,sep_max,2009,3.78,SEP,-0.02,Neutro,0.71,El Niño,NaN,SEM DADO,NaN,SEM DADO,-0.8,Negativo,0.59,El Niño
+Ross Sea,sep_max,2014,3.75,SEP,-1.12,Negativo,0.34,Neutro,NaN,SEM DADO,NaN,SEM DADO,0.34,Positivo,0.12,Neutro
+Ross Sea,sep_max,2011,3.75,SEP,-1.25,Negativo,-0.69,La Niña,NaN,SEM DADO,NaN,SEM DADO,-0.9,Negativo,-0.31,Neutro
+Ross Sea,sep_min,2003,2.47,SEP,-0.32,Negativo,0.21,Neutro,NaN,SEM DADO,NaN,SEM DADO,0.21,Positivo,-0.07,Neutro
+Ross Sea,sep_min,2004,2.6,SEP,0.25,Positivo,0.66,El Niño,NaN,SEM DADO,NaN,SEM DADO,0.87,Positivo,0.39,Neutro
+Ross Sea,sep_min,1986,2.62,SEP,0.85,Positivo,0.37,Neutro,NaN,SEM DADO,NaN,SEM DADO,-0.23,Negativo,-0.01,Neutro
+Ross Sea,sep_min,1987,2.71,SEP,-0.8,Negativo,1.32,El Niño,NaN,SEM DADO,NaN,SEM DADO,-0.25,Negativo,1.06,El Niño
+Ross Sea,sep_min,1982,2.73,SEP,1.58,Positivo,1.43,El Niño,NaN,SEM DADO,NaN,SEM DADO,0.43,Positivo,0.56,El Niño
+Bellingshausen/Amundsen Seas,min_anual,1992,0.22,FEB,-1.63,Negativo,1.58,El Niño,-0.64,Negativo,0.51,El Niño,-0.93,Negativo,1.41,El Niño
+Bellingshausen/Amundsen Seas,min_anual,1997,0.22,FEB,-0.24,Negativo,-0.44,Neutro,-0.06,Neutro,0.96,El Niño,-0.44,Negativo,-0.55,La Niña
+Bellingshausen/Amundsen Seas,min_anual,1991,0.23,FEB,-0.85,Negativo,0.06,Neutro,-0.58,Negativo,0.49,Neutro,0.07,Neutro,0.15,Neutro
+Bellingshausen/Amundsen Seas,min_anual,2003,0.26,FEB,-0.36,Negativo,0.61,El Niño,-0.22,Negativo,0.18,Neutro,-0.2,Negativo,1.14,El Niño
+Bellingshausen/Amundsen Seas,min_anual,1993,0.29,FEB,0.44,Positivo,0.25,Neutro,0.57,Positivo,0.21,Neutro,-0.55,Negativo,0.05,Neutro
+Bellingshausen/Amundsen Seas,max_anual,2023,3.27,OCT,0.54,Positivo,1.63,El Niño,0.24,Positivo,0.85,El Niño,-0.64,Negativo,1.33,El Niño
+Bellingshausen/Amundsen Seas,max_anual,2015,3.18,AUG,1.06,Positivo,1.66,El Niño,0.71,Positivo,1.42,El Niño,0.93,Positivo,1.12,El Niño
+Bellingshausen/Amundsen Seas,max_anual,2018,3.12,SEP,1.46,Positivo,0.41,Neutro,0.43,Positivo,0.09,Neutro,0.01,Neutro,0.23,Neutro
+Bellingshausen/Amundsen Seas,max_anual,2010,3.02,SEP,0.4,Positivo,-1.39,La Niña,0.79,Positivo,-0.33,Neutro,2.0,Positivo,-0.95,La Niña
+Bellingshausen/Amundsen Seas,max_anual,2009,2.99,OCT,0.08,Neutro,0.95,El Niño,-0.19,Negativo,0.39,Neutro,-0.65,Negativo,0.64,El Niño
+Bellingshausen/Amundsen Seas,sep_max,2015,3.17,SEP,0.54,Positivo,1.9,El Niño,NaN,SEM DADO,NaN,SEM DADO,1.15,Positivo,1.37,El Niño
+Bellingshausen/Amundsen Seas,sep_max,2018,3.12,SEP,1.46,Positivo,0.41,Neutro,NaN,SEM DADO,NaN,SEM DADO,0.01,Neutro,0.23,Neutro
+Bellingshausen/Amundsen Seas,sep_max,2023,3.07,SEP,-1.05,Negativo,1.58,El Niño,NaN,SEM DADO,NaN,SEM DADO,-0.43,Negativo,1.13,El Niño
+Bellingshausen/Amundsen Seas,sep_max,2010,3.02,SEP,0.4,Positivo,-1.39,La Niña,NaN,SEM DADO,NaN,SEM DADO,2.0,Positivo,-0.95,La Niña
+Bellingshausen/Amundsen Seas,sep_max,2013,2.99,SEP,-1.66,Negativo,0.02,Neutro,NaN,SEM DADO,NaN,SEM DADO,-0.3,Negativo,-0.38,Neutro
+Bellingshausen/Amundsen Seas,sep_min,1988,1.55,SEP,-0.69,Negativo,-0.94,La Niña,NaN,SEM DADO,NaN,SEM DADO,-0.41,Negativo,-1.65,La Niña
+Bellingshausen/Amundsen Seas,sep_min,2002,1.65,SEP,-0.86,Negativo,0.92,El Niño,NaN,SEM DADO,NaN,SEM DADO,-0.6,Negativo,0.64,El Niño
+Bellingshausen/Amundsen Seas,sep_min,1992,1.78,SEP,0.44,Positivo,-0.14,Neutro,NaN,SEM DADO,NaN,SEM DADO,-1.04,Negativo,0.11,Neutro
+Bellingshausen/Amundsen Seas,sep_min,1983,1.81,SEP,-0.7,Negativo,-0.45,Neutro,NaN,SEM DADO,NaN,SEM DADO,0.55,Positivo,-0.19,Neutro
+Bellingshausen/Amundsen Seas,sep_min,1987,1.9,SEP,-0.8,Negativo,1.32,El Niño,NaN,SEM DADO,NaN,SEM DADO,-0.25,Negativo,1.06,El Niño

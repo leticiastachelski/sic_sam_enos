@@ -1,0 +1,21 @@
+Categoria,Ano,SIA (10⁶ km²),Mês do recorde,SAM médio anual,Fase SAM (anual),Niño 3.4 médio anual,Fase ENOS (anual),SIA em Set (10⁶ km²),SAM em Set,Fase SAM (Set),Niño 3.4 em Set,Fase ENOS (Set)
+Anual - min,1993,1.52,FEB,0.57,Positivo,0.21,Neutro,,,,,
+Anual - min,1997,1.81,FEB,-0.06,Neutro,0.96,El Niño,,,,,
+Anual - min,1984,1.86,FEB,-0.27,Negativo,-0.78,La Niña,,,,,
+Anual - min,2000,1.89,FEB,-0.12,Negativo,-0.95,La Niña,,,,,
+Anual - min,1999,1.91,FEB,0.63,Positivo,-1.21,La Niña,,,,,
+Anual - max,2020,18.79,SEP,0.43,Positivo,-0.31,Neutro,,,,,
+Anual - max,2014,18.65,SEP,0.08,Neutro,0.13,Neutro,,,,,
+Anual - max,2009,18.60,SEP,-0.19,Negativo,0.39,Neutro,,,,,
+Anual - max,2013,18.46,SEP,0.03,Neutro,-0.25,Neutro,,,,,
+Anual - max,2010,18.39,SEP,0.79,Positivo,-0.33,Neutro,,,,,
+Setembro - max,2020,,SEP,,,,,18.79,0.19,Positivo,-0.68,La Niña
+Setembro - max,2014,,SEP,,,,,18.65,-1.12,Negativo,0.34,Neutro
+Setembro - max,2009,,SEP,,,,,18.60,-0.02,Neutro,0.71,El Niño
+Setembro - max,2013,,SEP,,,,,18.46,-1.66,Negativo,0.02,Neutro
+Setembro - max,2010,,SEP,,,,,18.39,0.40,Positivo,-1.39,La Niña
+Setembro - min,1986,,SEP,,,,,14.02,0.85,Positivo,0.37,Neutro
+Setembro - min,1992,,SEP,,,,,14.13,0.44,Positivo,-0.14,Neutro
+Setembro - min,2003,,SEP,,,,,14.14,-0.32,Negativo,0.21,Neutro
+Setembro - min,2002,,SEP,,,,,14.28,-0.86,Negativo,0.92,El Niño
+Setembro - min,1988,,SEP,,,,,14.31,-0.69,Negativo,-0.94,La Niña

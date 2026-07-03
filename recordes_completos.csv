@@ -1,0 +1,31 @@
+# 5 MENORES EXTENSÕES MÍNIMAS ANUAIS
+Ano,SIA (10⁶ km²),Mês do recorde,SAM no mês,Fase SAM (mês),Niño no mês,Fase ENOS (mês),SAM médio anual,Fase SAM (anual),Niño médio anual,Fase ENOS (anual),SAM lag 3m,Fase SAM (lag),Niño lag 3m,Fase ENOS (lag)
+1993,1.52,FEB,0.44,Positivo,0.25,Neutro,0.57,Positivo,0.21,Neutro,-0.55,Negativo,0.05,Neutro
+1997,1.81,FEB,-0.24,Negativo,-0.44,Neutro,-0.06,Neutro,0.96,El Niño,-0.44,Negativo,-0.55,La Niña
+1984,1.86,FEB,-0.54,Negativo,-0.21,Neutro,-0.27,Negativo,-0.78,La Niña,0.04,Neutro,-1.19,La Niña
+2000,1.89,FEB,0.62,Positivo,-1.6,La Niña,-0.12,Negativo,-0.95,La Niña,1.32,Positivo,-1.73,La Niña
+1999,1.91,FEB,0.46,Positivo,-1.13,La Niña,0.63,Positivo,-1.21,La Niña,1.08,Positivo,-1.61,La Niña
+
+# 5 MAIORES EXTENSÕES MÁXIMAS ANUAIS
+Ano,SIA (10⁶ km²),Mês do recorde,SAM no mês,Fase SAM (mês),Niño no mês,Fase ENOS (mês),SAM médio anual,Fase SAM (anual),Niño médio anual,Fase ENOS (anual),SAM lag 3m,Fase SAM (lag),Niño lag 3m,Fase ENOS (lag)
+2020,18.79,SEP,0.19,Positivo,-0.68,La Niña,0.43,Positivo,-0.31,Neutro,-0.07,Neutro,-0.34,Neutro
+2014,18.65,SEP,-1.12,Negativo,0.34,Neutro,0.08,Neutro,0.13,Neutro,0.34,Positivo,0.12,Neutro
+2009,18.6,SEP,-0.02,Neutro,0.71,El Niño,-0.19,Negativo,0.39,Neutro,-0.8,Negativo,0.59,El Niño
+2013,18.46,SEP,-1.66,Negativo,0.02,Neutro,0.03,Neutro,-0.25,Neutro,-0.3,Negativo,-0.38,Neutro
+2010,18.39,SEP,0.4,Positivo,-1.39,La Niña,0.79,Positivo,-0.33,Neutro,2.0,Positivo,-0.95,La Niña
+
+# 5 MAIORES EXTENSÕES EM SETEMBRO
+Ano,SIA em Set (10⁶ km²),SAM em Set,Fase SAM (Set),Niño em Set,Fase ENOS (Set),SAM lag 3m (Jun-Ago),Fase SAM (lag Set),Niño lag 3m (Jun-Ago),Fase ENOS (lag Set)
+2020,18.79,0.19,Positivo,-0.68,La Niña,-0.07,Neutro,-0.34,Neutro
+2014,18.65,-1.12,Negativo,0.34,Neutro,0.34,Positivo,0.12,Neutro
+2009,18.6,-0.02,Neutro,0.71,El Niño,-0.8,Negativo,0.59,El Niño
+2013,18.46,-1.66,Negativo,0.02,Neutro,-0.3,Negativo,-0.38,Neutro
+2010,18.39,0.4,Positivo,-1.39,La Niña,2.0,Positivo,-0.95,La Niña
+
+# 5 MENORES EXTENSÕES EM SETEMBRO
+Ano,SIA em Set (10⁶ km²),SAM em Set,Fase SAM (Set),Niño em Set,Fase ENOS (Set),SAM lag 3m (Jun-Ago),Fase SAM (lag Set),Niño lag 3m (Jun-Ago),Fase ENOS (lag Set)
+1986,14.02,0.85,Positivo,0.37,Neutro,-0.23,Negativo,-0.01,Neutro
+1992,14.13,0.44,Positivo,-0.14,Neutro,-1.04,Negativo,0.11,Neutro
+2003,14.14,-0.32,Negativo,0.21,Neutro,0.21,Positivo,-0.07,Neutro
+2002,14.28,-0.86,Negativo,0.92,El Niño,-0.6,Negativo,0.64,El Niño
+1988,14.31,-0.69,Negativo,-0.94,La Niña,-0.41,Negativo,-1.65,La Niña
